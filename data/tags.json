@@ -1,0 +1,11 @@
+{
+  "tecnologia": ["IA", "programacao", "robotica", "hardware", "seguranca", "design", "hackathon", "open-source"],
+  "musica": ["musica", "rock", "hiphop", "pop", "mpb", "funk", "sertanejo", "eletronica", "kpop", "tocar-instrumento", "cantar"],
+  "movimento": ["dancar", "futebol", "volei", "basquete", "academia", "corrida", "skate", "natacao", "lutas", "trilha"],
+  "jogos": ["jogar", "fps", "rpg", "moba", "jogos-de-tabuleiro", "xadrez", "minecraft"],
+  "telas": ["filmes", "series", "anime", "terror", "comedia", "ficcao-cientifica", "documentario"],
+  "arte": ["desenhar", "fotografia", "escrever", "teatro", "ler", "manga-e-quadrinhos", "editar-video"],
+  "saber": ["matematica", "fisica", "biologia", "historia", "filosofia", "idiomas", "astronomia"],
+  "vida": ["cozinhar", "viajar", "animais", "natureza", "voluntariado", "empreendedorismo", "cafe", "moda"],
+  "jeito": ["introvertido", "extrovertido", "noturno", "matutino", "competitivo", "curioso", "organizado", "improvisador"]
+}

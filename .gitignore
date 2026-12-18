@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+# dados de pessoas reais nunca vao para o repositorio
+data/*.local.json
